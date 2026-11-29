@@ -1,0 +1,6 @@
+# 樹莓派沒有 NVIDIA GPU：從 PyTorch 官方 CPU 版來源安裝，避免下載好幾 GB 用不到的 CUDA 套件
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+ultralytics==8.4.220
+flask
