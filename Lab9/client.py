@@ -1,8 +1,10 @@
 """Lab9 筆電端：開筆電鏡頭，把畫面傳給樹莓派偵測，再把結果畫在畫面上
 
 執行方式（在你的筆電，不是樹莓派）：
-    pip install opencv-python requests
-    python client.py
+    先把這個 client.py 複製到筆電的課程資料夾（從 GitHub 或樹莓派，同 Lab5）
+    py -m pip install opencv-python requests
+    py client.py
+    （Mac 把 py 換成 python3）
 
 筆電和樹莓派要連在同一個網路（例如同一個手機熱點）。
 """
